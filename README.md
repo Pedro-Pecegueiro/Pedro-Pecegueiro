@@ -14,7 +14,7 @@
 
 ## Sobre mim
 
-Sou estudante de Engenharia de Software, atualmente no 7º semestre, com experiência em suporte técnico, infraestrutura de TI, redes, banco de dados e segurança da informação.
+Sou estudante de Engenharia de Software, atualmente no 8º semestre, com experiência em suporte técnico, infraestrutura de TI, redes, banco de dados e segurança da informação.
 
 Tenho direcionado meus estudos e projetos para programação em Python, desenvolvimento de aplicações web, banco de dados, redes de computadores e fundamentos de segurança. Busco oportunidades de estágio ou nível júnior em tecnologia, especialmente em áreas ligadas a desenvolvimento Python, banco de dados, infraestrutura, redes e segurança.
 
