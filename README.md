@@ -80,7 +80,7 @@ Repositório: [Projeto-Agencia-Viagem](https://github.com/Pedro-Pecegueiro/Proje
 ## Experiência prévia
 
 **Técnico de Suporte em TI - Prestador de Serviços**  
-RMA Tech & MGCF | 10/2020 - 09/2022
+RMA Tech & MGCF | 10/2021 - 09/2022
 
 - Suporte técnico a sistemas operacionais
 - Configuração e administração de redes locais e ativos de rede.
