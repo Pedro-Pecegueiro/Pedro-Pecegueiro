@@ -82,9 +82,8 @@ Repositório: [Projeto-Agencia-Viagem](https://github.com/Pedro-Pecegueiro/Proje
 **Técnico de Suporte em TI - Prestador de Serviços**  
 RMA Tech & MGCF | 10/2020 - 09/2022
 
-- Suporte técnico a sistemas operacionais, aplicativos e infraestrutura de TI.
+- Suporte técnico a sistemas operacionais
 - Configuração e administração de redes locais e ativos de rede.
-- Apoio a rotinas de banco de dados, backup e manutenção de sistemas.
 - Ajustes de firewall e controle de acesso.
 - Atendimento a demandas técnicas com foco em diagnóstico e resolução de problemas.
 
